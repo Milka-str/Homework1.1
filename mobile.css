@@ -1,0 +1,125 @@
+@media (max-width: 767px) {
+  .head1 {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+.games-section {
+  display: none;
+}
+
+.ollhead {
+  display: flex;
+  flex-direction: column;
+}
+
+.head1-star2 {
+  position: relative;
+  margin-top: 12px;
+  padding-left: 38px;
+  width: 35px;
+  height: 35px;
+  padding-bottom: 0px;
+  /* border-width: 1px; */
+}
+
+.head1-star3 {
+  position: relative;
+  margin-top: 64px;
+  padding-left: 91px;
+  width: 21px;
+  height: 21px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-top: 15px;
+}
+
+.hero-text-1 {
+  width: 262px;
+  margin-top: 15px;
+  font-size: 40px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.hero-text-2 {
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  width: 296px;
+  height: 60px;
+  margin-bottom: 0px;
+  font-size: 16px;
+  line-height: 100%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.text {
+  color: #202027;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 16px;
+  line-height: 100%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.cta-button {
+  width: 285px;
+  height: 55px;
+  background-color: #000;
+  color: white;
+  border: 1px solid #000;
+  border-radius: 60px;
+  margin-top: 36px;
+  gap: 10px;
+  padding: 16px 28px 16px 28px;
+}
+
+.cta-batton.text {
+  width: 78px;
+  height: 23px;
+}
+
+.head1-star4 {
+  position: relative;
+  padding-top: 20px;
+  padding-left: 286px;
+  width: 39px;
+  height: 41px;
+  margin-top: 5px;
+}
+
+.head1-star5 {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  padding-top: 39px;
+  padding-left: 255px;
+}
+
+.vector-img {
+  width: 223px;
+  height: 238px;
+}
+.vector-img img {
+  display: none;
+}
+.vector-img {
+  background-image: url("Vector new.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: absolute;
+  right: 0;
+}
+
+.scrolling-banner {
+  padding-top: 79px;
+}/*# sourceMappingURL=mobile.css.map */
