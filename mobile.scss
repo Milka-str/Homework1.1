@@ -1,0 +1,341 @@
+@media (max-width: 767px) {
+    .head1 {
+        padding-left: calc(50% - 172px);
+        padding-right: calc(50% - 172px);
+    }
+}
+
+.games-section {
+    display: none;
+}
+
+.ollhead {
+    width: 376px;
+    height: 700px;
+    left: 1px;
+}   
+
+
+
+.head1-star2 {
+    position: relative;
+    margin-top: 12px;
+    padding-left: 20px;
+    
+    padding-bottom: 0px;
+    /* border-width: 1px; */
+}
+.star2 {
+    width: 35px;
+    height: 35px;
+}
+
+.head1-star3 {
+    position: relative;
+    margin-top: 64px;
+    padding-left: 74px;
+    
+}
+
+.star3 {
+    width: 21px;
+    height: 21px;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 15px;
+}
+
+.hero-text-1 {   
+    width: 262px;
+    margin-top: 15px;
+    font-size: 40px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.hero-text-2 {
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0;
+    width: 296px;
+    height: 60px;
+    margin-bottom: 0px;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.text {   
+    color: #202027;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.cta-button {
+    width: 285px;
+    height: 55px;
+    background-color: #000;
+    color: white;
+    border: 1px solid #000;
+    border-radius: 60px;
+    margin-top: 36px;
+    gap: 10px;
+    padding: 16px 28px 16px 28px;
+    //margin-bottom: 131px;
+}
+
+.cta-batton.text {
+    width: 78px;
+    height: 23px;
+}
+
+.head1-star4 {
+    position: relative;
+    padding-left: 286px;   
+    margin-top: 5px;
+}
+
+.star4 {
+    width: 39px;
+    height: 41px;
+}
+
+.head1-star5 {
+    position: relative;    
+    padding-top: 39px;
+    padding-left: 255px;
+}
+
+.star5 {
+    width: 18px;
+    height: 18px;
+}
+
+.vector-img {
+    // Задаем размеры контейнера под новое изображение
+    width: 223px; 
+    height: 238px;
+    
+    // Убираем старую картинку из разметки визуально
+    img {
+        display: none;
+    }
+    
+    // Устанавливаем новую картинку как фон для родительского блока
+    background-image: url('Vector new.svg');
+    background-repeat: no-repeat;
+    position: absolute;
+    right: 0px;
+}
+
+
+
+.scrolling-banner {
+    padding-top: 79px;
+}
+
+.minigames {
+    padding-left: calc(50% - 172px);
+    padding-right: calc(50% - 172px);
+    width: 343px;
+    height: 3681px;
+    //padding: 0;
+}
+
+.minigames h3 {
+    width: 250px;
+    height: 49px;
+    font-size: 40px;    
+}
+
+.minigames-card {
+    gap: 24px;
+    background-color: #202027;
+}
+
+
+.minigames-card.small {
+    width: 343px;
+    height: 528px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;          
+}
+
+.minigames-card.large {
+    width: 343px;
+    height: 567px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;  
+}
+
+.minigames-card img {
+    -o-object-fit: cover;
+    object-fit: cover;
+    width: 343px;
+    height: 243px;
+    border-radius: 30px;
+}
+
+.game-title {
+    font-size: 32px;
+    width: 284px;
+    height: 39px;
+    padding: 29px 29px 16px 29px;
+    text-align: left;
+    margin-top: 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+.minigames-card.small {
+  .game-title {
+    &:after {
+    content: "Попробуй угадать случайное  число от 1 до 100.";
+        font-weight: 400;
+        font-size: 16px;        
+        line-height: 100%;
+        margin-top: 16px;
+    }
+    
+  }
+}
+
+.minigames-card.large {
+    .game-title.two {  
+        position: relative;  
+        &::after {
+        content: "Попробуй решить простые  арифметические задачи.";
+        }
+    }
+}
+
+.minigames-card.small {
+    .game-title.three {  
+        position: relative;  
+        &::after {
+        content: "Попробуй ввести текст, который  будет перевернут.";
+        }
+    }
+}
+
+.minigames-card.large {
+    .game-title.four {  
+        position: relative;  
+        &::after {
+        content: "Сыграй в популярную игру против компьютера.";
+        }
+    }
+}
+
+.minigames-card.small {
+    .game-title.five {  
+        position: relative;  
+        &::after {
+        content: "Отвечай на вопросы викторины с вариантами ответов.";
+        }
+    }
+}
+
+.minigames-card.large {
+    .game-title.six {  
+        position: relative;  
+        &::after {
+        content: "Игра, в которой при клике  на кнопку фон страницы меняется на случайный.";
+        }
+    }
+}
+
+.minigames-card.large {
+  .game-title {
+    &:after {
+        content: "Попробуй угадать случайное  число от 1 до 100.";
+        font-weight: 400;
+        font-size: 16px;
+        
+        line-height: 100%;
+        margin-top: 16px;
+        }
+    }
+}    
+ 
+.minigames-card.small {
+    position: relative;
+    &::after {
+      content: "Играть!";
+        position: absolute;
+        width: 285px;
+        //height: 55px;
+        border-width: 1px;
+        gap: 10px;
+        border-radius: 60px;
+        margin-top: 442px;
+        //bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: #202727;
+        font: size 16px;
+        font-weight: bold;
+        //color: #ffffff;
+        text-align: center;
+        padding-top: 16px;
+        padding-bottom: 16px;    
+    }
+}
+
+.minigames-card.large {
+    position: relative;
+    &::after {
+      content: "Играть!";
+        position: absolute;
+        width: 285px;
+        //height: 55px;
+        border-width: 1px;
+        gap: 10px;
+        border-radius: 60px;
+        margin-top: 442px;
+        //bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: #202727;
+        font: size 16px;
+        font-weight: bold;
+        //color: #ffffff;
+        text-align: center;
+        padding-top: 16px;
+        padding-bottom: 16px; 
+        bottom: 32px;   
+    }
+}
+  
+.footer {
+        background: #BDED35;
+        text-align: center;
+        font-weight: bold;
+        padding-top: 30px;
+        padding-bottom: 30px;
+        width: 190;
+        height: 20;
+        left: 93px;
+        size: 16px;
+        color: #000000;
+        font-weight: 600;
+        font-style: SemiBold;
+        font-size: 16px;
+        line-height: 100%;
+        
+}
+

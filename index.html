@@ -3,13 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 user-scalable=0">
     <title>Homework1</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css" media="screen and (max-width: 768px)">
 </head>
+
 <body>
   <!-- Центральный блок -->
   <div class="head1">
@@ -17,10 +19,10 @@
        <span class="vector-star">
          <span class="head-star">
           <div class="head1-star3">
-            <img src="Star 3.svg" alt="star3"></p>
+            <img src="Star 3.svg" alt="star3" class="star3"></p>
           </div>
           <div class="head1-star2">
-            <img src="Star 2.svg" alt="star2"></p>
+            <img src="Star 2.svg" alt="star2" class="star2" ></p>
           </div>
       
           <div class="hero">
@@ -28,16 +30,16 @@
             <p class="hero-text-2">Тебе предстоит пройти несколько увлекательных игр. Если готов, нажимай <span class="text">«Поехали!»</span> и <span class="text
               ">приступай.</p>
              </span>
-            <button class="cta-button">ПОЕХАЛИ!</button>
+            <button class="cta-button text">ПОЕХАЛИ!</button>
           </div>
           <div class="head1-star5">
-            <img src="Star 5.svg" alt="star5"></p>
+            <img src="Star 5.svg" alt="star5" class="star5"></p>
           </div>
           <div class="head1-star4">
-            <img src="Star 4.svg" alt="star4"></p>
+            <img src="Star 4.svg" alt="star4" class="star4"></p>
           </div>
         </span>  
-      <div class="green-vector">
+      <div class="green-vector vector-img">
         <div  class="vector">
           <img src="Group 1597880565.svg" alt="набор">
         </div>    
@@ -162,33 +164,38 @@
         <!--Карточка 2 -->
         <div class="minigames-card large" onclick="window.location.href='game2.html'">
           <img src="Обложка карточки (1).png" alt="Простая арифметика">
-          <div class="game-title">Простая арифметика</div>
+          <div class="game-title two">Простая арифметика</div>
         </div>
 
         <!-- Карточка 3 -->
         <div class="minigames-card small" onclick="window.location.href='game3.html'">
           <img src="Обложка карточки (2).png" alt="Переверни текст">
-          <div class="game-title">Переверни текст</div>
+          <div class="game-title three">Переверни текст</div>
         </div>
 
         <!-- Карточка 4 -->
         <div class="minigames-card large" onclick="window.location.href='game4.html'">
           <img src="Обложка карточки (3).png" alt="Камень, ножницы, бумага">
-          <div class="game-title">Камень, ножницы, бумага</div>
+          <div class="game-title four">Камень, ножницы, бумага</div>
         </div>
 
         <!-- Карточка 5 -->
         <div class="minigames-card small" onclick="window.location.href='game5.html'">
           <img src="Обложка карточки (4).png" alt="Простая викторина">
-          <div class="game-title">Простая викторина</div>
+          <div class="game-title five">Простая викторина</div>
         </div>
 
         <!-- Карточка 6 -->
         <div class="minigames-card large" onclick="window.location.href='game6.html'">
           <img src="Обложка карточки (5).png" alt="Генератор случайных цветов">
-          <div class="game-title">Генератор случайных цветов</div>
+          <div class="game-title six">Генератор случайных цветов</div>
         </div>
       </div>
   </section>
 </body>
+
+<footer>
+  <div class="footer">Все права защищены.
+  </div>
+</footer>
 </html>
