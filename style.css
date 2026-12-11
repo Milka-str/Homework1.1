@@ -31,39 +31,46 @@ body {
   height: 800;
   display: flex;
   flex-direction: row;
-  position: relative;
 }
 
-.star3 {
-  position: absolute;
-  margin-top: 69px;
-  padding-left: 156px;
+.head-star {
+  display: flex;
+  flex-direction: column;
 }
 
-.star2 {
-  position: absolute;
-  margin-top: 94px;
-  padding-left: 63px;
-  padding-bottom: 45px;
+.vectors {
+  border-width: 1px;
 }
 
-.star4 {
-  position: absolute;
-  margin-top: 568px;
-  padding-left: 1013px;
+.vector4781 {
+  width: 142;
+  height: 179;
+  top: 254px;
+  left: 1067px;
+  border-width: 1px;
 }
 
-.star5 {
-  position: absolute;
-  padding-left: 948px;
-  padding-top: 538px;
+.vector4788 {
+  border-right: 113px;
+  top: 468px;
 }
 
+.vector4782 {
+  width: 219.88;
+  height: 418;
+}
+
+.vector4791 {
+  width: 34;
+  height: 124;
+  top: 663px;
+  left: 1345px;
+  border-width: 1px;
+}
 
 .hero {
-  position: relative;
-  margin-left: 120px;
- 
+  display: flex;
+  flex-direction: column;
 }
 
 .hero-text-1 {
@@ -108,7 +115,6 @@ body {
   cursor: pointer;
   transition: all 0.15s ease;
   margin-top: 16px;
-  margin-left: 120px;
 }
 
 .cta-button:active {
@@ -117,16 +123,42 @@ body {
   border-color: #000;
 }
 
+.head1-star3 {
+  position: absolute;
+  margin-top: 69px;
+  padding-left: 156px;
+}
 
+.head1-star2 {
+  position: absolute;
+  margin-top: 94px;
+  padding-left: 63px;
+  padding-bottom: 45px;
+}
+
+.head1-star4 {
+  position: absolute;
+  margin-top: 568px;
+  padding-left: 1013px;
+}
+
+.head1-star5 {
+  position: absolute;
+  padding-left: 948px;
+  padding-top: 538px;
+}
 
 /* Анимированная полоса внизу */
 .scrolling-banner {
   position: relative;
+  bottom: 0;
+  left: 100%;
   white-space: nowrap;
   display: flex;
   align-items: flex-end;
   animation: scrollBanner 20s linear infinite;
-} 
+  padding-top: 59px;
+}
 
 .scrolling-banner img {
   height: 48px;
@@ -259,7 +291,7 @@ body {
   background-color: #000;
   color: white;
   padding: 80px 120px;
-  
+  height: 3310px;
   margin-top: auto;
 }
 
