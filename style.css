@@ -383,6 +383,9 @@ body {
   width: 505px;
 }
 
+.conditions.right {
+  padding-left: 0px;
+}
 .game-title.mini {
   padding: 0;
 }
@@ -410,12 +413,12 @@ body {
   color: black;
 } 
 .footer {
-  background: #BDED35;
-  left: 93px;
-  size: 16px;
-  color: #000000;
-  font-weight: 600;
-  margin-top: 144px;
-  font-size: 29px;
-  padding: 61px 578px 60px 578px;
+    background: #BDED35;
+    margin-top: 144px;
+    height: 90px;
+    padding-top: 61px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    text-align: center;
 }/*# sourceMappingURL=style.css.map */
