@@ -97,18 +97,16 @@
     color: white;
     border: 1px solid #000;
     border-radius: 60px;
-    margin-top: 36px;
     gap: 10px;
     padding: 16px 28px 16px 28px;
     margin-left: 29px;
 }
 
-.cta-batton.text {
-    width: 78px;
-    height: 23px;
+.cta-button.text.game {
+    width: 285px;
+    height: 55px;
+
 }
-
-
 
 .vector-img {
     // Задаем размеры контейнера под новое изображение
@@ -121,11 +119,11 @@
     }
     
     // Устанавливаем новую картинку как фон для родительского блока
-    background-image: url('Vector new.svg');
+    background-image: url('Star/Vector new.svg');
     background-repeat: no-repeat;
     position: absolute;
     left: 187px;
-    margin-top: -371;
+    margin-top: -493px;
 }
 
 
@@ -137,35 +135,52 @@
 .minigames {
     padding-left: calc(50% - 172px);
     padding-right: calc(50% - 172px);
+    height: auto;
 }
+
+.star6 {
+  display: none;
+}
+
+.star7 {
+  display: none;     
+}
+
+.star8 {
+  display: none;
+}
+
+.star10 {
+  display: none;
+}    
 
 .minigames h3 {
     width: 250px;
     height: 49px;
-    font-size: 40px;    
+    font-size: 40px; 
+    margin-top: 48px;   
 }
 
 .minigames-card {
     gap: 24px;
-    background-color: #202027;
+    padding-top: 0px;
+    width: 343px;
 }
 
 
 .minigames-card.small {
-    width: 343px;
+    justify-content: unset;
     height: 528px;
     display: flex;
     flex-direction: column;
-    align-items: center;
     background-color: white;          
 }
 
 .minigames-card.large {
-    width: 343px;
+   
     height: 567px;
     display: flex;
     flex-direction: column;
-    align-items: center;
     background-color: white;  
 }
 
@@ -173,149 +188,43 @@
     -o-object-fit: cover;
     object-fit: cover;
     width: 343px;
-    height: 243px;
+    height: 284px;
     border-radius: 30px;
 }
 
-.game-title {
+
+.game-title.mini {
     font-size: 32px;
+    padding-left: 29px;
+}
+
+.conditions {
+    padding: 0px 0px;
     width: 284px;
-    height: 39px;
-    padding: 29px 29px 16px 29px;
-    text-align: left;
-    margin-top: 0px;
-    display: flex;
-    flex-direction: column;
+    height: 182px;
+    gap: 16px;
 }
 
-.minigames-card.small {
-  .game-title {
-    &:after {
-    content: "Попробуй угадать случайное  число от 1 до 100.";
-        font-weight: 400;
-        font-size: 16px;        
-        line-height: 100%;
-        margin-top: 16px;
-    }
+.h1 {  
+    font-weight: 400;
+    font-size: 16px;        
+    line-height: 100%;
+    padding-left: 29px;
+    width: 249px;
+}
     
-  }
-}
 
-.minigames-card.large {
-    .game-title.two {  
-        position: relative;  
-        &::after {
-        content: "Попробуй решить простые  арифметические задачи.";
-        }
-    }
-}
-
-.minigames-card.small {
-    .game-title.three {  
-        position: relative;  
-        &::after {
-        content: "Попробуй ввести текст, который  будет перевернут.";
-        }
-    }
-}
-
-.minigames-card.large {
-    .game-title.four {  
-        position: relative;  
-        &::after {
-        content: "Сыграй в популярную игру против компьютера.";
-        }
-    }
-}
-
-.minigames-card.small {
-    .game-title.five {  
-        position: relative;  
-        &::after {
-        content: "Отвечай на вопросы викторины с вариантами ответов.";
-        }
-    }
-}
-
-.minigames-card.large {
-    .game-title.six {  
-        position: relative;  
-        &::after {
-        content: "Игра, в которой при клике  на кнопку фон страницы меняется на случайный.";
-        }
-    }
-}
-
-.minigames-card.large {
-  .game-title {
-    &:after {
-        content: "Попробуй угадать случайное  число от 1 до 100.";
-        font-weight: 400;
-        font-size: 16px;
-        
-        line-height: 100%;
-        margin-top: 16px;
-        }
-    }
-}    
  
-.minigames-card.small {
-    position: relative;
-    &::after {
-      content: "Играть!";
-        position: absolute;
-        width: 285px;
-        //height: 55px;
-        border-width: 1px;
-        gap: 10px;
-        border-radius: 60px;
-        margin-top: 442px;
-        //bottom: 10px;
-        left: 50%;
-        transform: translateX(-50%);
-        background-color: #202727;
-        font: size 16px;
-        font-weight: bold;
-        //color: #ffffff;
-        text-align: center;
-        padding-top: 16px;
-        padding-bottom: 16px;    
-    }
-}
 
-.minigames-card.large {
-    position: relative;
-    &::after {
-      content: "Играть!";
-        position: absolute;
-        width: 285px;
-        //height: 55px;
-        border-width: 1px;
-        gap: 10px;
-        border-radius: 60px;
-        margin-top: 442px;
-        //bottom: 10px;
-        left: 50%;
-        transform: translateX(-50%);
-        background-color: #202727;
-        font: size 16px;
-        font-weight: bold;
-        //color: #ffffff;
-        text-align: center;
-        padding-top: 16px;
-        padding-bottom: 16px; 
-        bottom: 32px;   
-    }
-}
   
 .footer {
-        background: #BDED35;
         text-align: center;
-        left: 93px;
-        size: 16px;
-        color: #000000;
-        font-weight: 600;
-        padding: 40px 92px 40px 92px;
-    }
+        padding: 40px 92px;
+        margin-top: 10px;
+        height: 20px;
+        padding-left: calc(50% - 172px);
+        padding-right: calc(50% - 172px);
+        font-size: 16px;
+}
 
 
