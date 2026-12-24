@@ -159,14 +159,14 @@
 
 .minigames-card.small {
   justify-content: unset;
-  height: 528px;
+  padding-bottom: 30px;
   display: flex;
   flex-direction: column;
   background-color: white;
 }
 
 .minigames-card.large {
-  height: 567px;
+  padding-bottom: 30px;
   display: flex;
   flex-direction: column;
   background-color: white;
@@ -188,7 +188,6 @@
 .conditions {
   padding: 0px 0px;
   width: 284px;
-  height: 182px;
   gap: 16px;
 }
 
