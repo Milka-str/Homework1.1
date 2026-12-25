@@ -27,7 +27,7 @@
               <h1 class="hero-text-1">Добро пожаловать <br> на мой сайт мини-игр</h1>
               <p class="hero-text-2">Тебе предстоит пройти несколько увлекательных игр. Если готов, нажимай <class="text">«Поехали!» и <class="text">приступай.</p>
             </div>
-            <button class="cta-button text">Поехали!</button>
+            <button class="cta-button text" onclick="document.querySelector('.games-section').scrollIntoView({behavior: 'smooth' })">Поехали!</button>
           </div>
           
           
@@ -72,29 +72,29 @@
     <div class="games-grid">
       
       <!-- Карточка 1 -->
-      <div class="game-card small" onclick="document.querySelector('.game-title.mini.one').scrollIntoView({behavior: 'smooth' })">
+      <div class="game-card small">
         <img src="Star/Обложка карточки (1).png" alt="Игра №1">
         <div class="game-text">
-          <div class="game-tag one">Игра №1</div>
+          <button class="game-tag one" onclick="document.querySelector('.game-title.mini.one').scrollIntoView({behavior: 'smooth' })">Игра №1</button>
           <div class="game-title">Угадай число</div>
         </div>  
       </div>
 
       <!-- Карточка 2 -->
-       <div class="game-card large" onclick="document.querySelector('.game-title.mini.two').scrollIntoView({behavior: 'smooth' })">
+       <div class="game-card large">
         <img src="Star/Обложка карточки (2.).png" alt="Простая арифметика">
         <div class="game-text">
-          <div class="game-tag">Игра №2</div>
+          <button class="game-tag"  onclick="document.querySelector('.game-title.mini.two').scrollIntoView({behavior: 'smooth' })">Игра №2</button>
           <div class="game-title">Простая арифметика</div>
         </div>
         
       </div>
 
       <!-- Карточка 3 -->
-      <div class="game-card small" onclick="document.querySelector('.game-title.mini.three').scrollIntoView({ behavior: 'smooth' })">
+      <div class="game-card small">
         <img src="Star/Обложка карточки (3.).png" alt="Переверни текст">
         <div class="game-text">
-          <div class="game-tag">Игра №3</div>
+          <button class="game-tag"  onclick="document.querySelector('.game-title.mini.three').scrollIntoView({ behavior: 'smooth' })">Игра №3</button>
           <div class="game-title">Переверни текст</div>
         </div>
         
@@ -103,10 +103,10 @@
        
       
         <!-- Карточка 4 -->
-        <div class="game-card large bottom-row" onclick="document.querySelector('.game-title.mini.four').scrollIntoView({ behavior: 'smooth' })">
+        <div class="game-card large bottom-row">
           <img src="Star/Обложка карточки (4.).png" alt="Камень, ножницы, бумага">
           <div class="game-text">
-            <div class="game-tag">Игра №4</div>
+            <button class="game-tag"  onclick="document.querySelector('.game-title.mini.four').scrollIntoView({ behavior: 'smooth' })">Игра №4</button>
             <div class="game-title">Камень, ножницы, <br>бумага</div>
         </div>
         </div>  
@@ -115,10 +115,10 @@
 
        
         <!-- Карточка 5 -->
-        <div class="game-card small" onclick="document.querySelector('.game-title.mini.five').scrollIntoView({ behavior: 'smooth' })">
+        <div class="game-card small">
           <img src="Star/Обложка карточки (5.).png" alt="Простая викторина">
           <div class="game-text">
-            <div class="game-tag">Игра №5</div>
+            <button class="game-tag"  onclick="document.querySelector('.game-title.mini.five').scrollIntoView({ behavior: 'smooth' })">Игра №5</button>
             <div class="game-title">Простая викторина</div>
           </div>
           
@@ -127,10 +127,10 @@
       
 
         <!-- Карточка 6 -->
-        <div class="game-card large bottom-row" onclick="document.querySelector('.game-title.mini.six').scrollIntoView({ behavior: 'smooth' })">
+        <div class="game-card large bottom-row">
           <img src="Star/Обложка карточки (6.).png" alt="Генератор случайных цветов">
           <div class="game-text">
-            <button class="game-tag">Игра №6</button>
+            <button class="game-tag"  onclick="document.querySelector('.game-title.mini.six').scrollIntoView({ behavior: 'smooth' })">Игра №6</button>
             <div class="game-title">Генератор случайных цветов</div>
           </div>
         </div>   
