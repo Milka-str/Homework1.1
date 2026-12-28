@@ -115,12 +115,17 @@ body {
   cursor: pointer;
   transition: all 0.15s ease;
   margin-top: 16px;
+  z-index: 2;
 }
 
 .cta-button:active {
   background-color: white;
   color: #000;
   border-color: #000;
+}
+
+.cta-button:hover {
+  transform: translateY(-5px);
 }
 
 /* Анимированная полоса внизу */
@@ -250,7 +255,7 @@ body {
 }
 
 .game-tag:hover {
-  text-decoration: none;
+  transform: translateY(-5px);
 }
 
 .game-title {
