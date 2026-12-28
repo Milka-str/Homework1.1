@@ -118,15 +118,14 @@ body {
   z-index: 2;
 }
 
-.cta-button:active {
+.cta-button:hover {
+  transform: translateY(-5px);
   background-color: white;
   color: #000;
   border-color: #000;
 }
 
-.cta-button:hover {
-  transform: translateY(-5px);
-}
+
 
 /* Анимированная полоса внизу */
 .scrolling-banner {
