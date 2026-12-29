@@ -1,42 +1,35 @@
-// Массив вопросов и правильных ответов
 const quiz = [
-    {
- question: "Какого цвета небо?",
- variant: ["Красный", "Синий", "Зеленый"],
- resalt: 1 // номер правильного ответа
-    },
-    {
- question: "Сколько дней в неделе?",
- variant: ["Шесть", "Семь", "Восемь"],
-        resalt:1    },
-    {
- question: "Сколько у человека пальцев на одной руке?",
- variant: ["Четыре", "Пять", "Шесть"],
-        resalt: 1
-    }
+  {
+    question: "Какой цвет небо?",
+    options: ["1. Красный", "2. Синий", "3. Зеленый"],
+    correctAnswer: 2
+  },
+  {
+    question: "Сколько дней в неделе?",
+    options: ["1. Шесть", "2. Семь", "3. Восемь"],
+    correctAnswer: 2
+  },
+  {
+    question: "Сколько у человека пальцев на одной руке?",
+    options: ["1. Четыре", "2. Пять", "3. Шесть"],
+    correctAnswer: 2
+  }
 ];
 
-// Переменная для подсчета правильных ответов
-let resalt = 0;
+function startQuiz() {
+  let correct = 0;
 
-// Цикл для прохождения каждого вопроса
-for (let i = 0; i < quiz.length; i++) {
-    // Вывод вопроса и вариантов ответов
-    let question = quiz[i].question;
-    let variant = quiz[i].variant;
-    
-    // Создание строки с вариантами ответов
-    let options = "";
-    for (let j = 0; j < variant.length; j++) {
-options += `${j + 1}. ${variant[j]}$\n$`;    }
-    
-    // Запрос ответа у пользователя
-let answer = prompt(`${question}\n${options}`);
-    // Проверка ответа и подсчет правильных ответов
-    if (parseInt(answer) === quiz[i].resalt) {
-        resalt++;
+  for (const item of quiz) {
+    const answer = prompt(item.question + "\n" + item.options.join("\n"));
+
+    if (answer === null) continue;
+
+    const chosen = Number(answer.trim());
+
+    if (chosen === item.correctAnswer) {
+      correct++;
     }
-}
+  }
 
-// Вывод результата
-alert(`Вы правильно ответили на ${resalt} из ${quiz.length} вопросов.`);
+  alert("Правильных ответов: " + correct);
+}
