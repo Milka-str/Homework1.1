@@ -127,6 +127,8 @@ body {
 
 
 
+
+
 /* Анимированная полоса внизу */
 .scrolling-banner {
   position: relative;
@@ -280,7 +282,7 @@ body {
   position: absolute;
   margin-top: 36px;
   right: 124px;
-     
+
 }
 
 .star8 {
@@ -331,11 +333,11 @@ body {
   gap: 32px;
   width: 100%;
   flex-wrap: nowrap;
- 
+
   flex-direction: column;
   border-radius: 30px;
   overflow: hidden;
-  
+
   cursor: pointer;
   transition: transform 0.2s ease;
   padding-top: 72px;
@@ -361,7 +363,7 @@ body {
   background-color: white;
   padding-top: 0;
   justify-content: space-between;
-  
+
 }
 
 .minigames-card.large {
@@ -369,7 +371,7 @@ body {
   flex-direction: row;
   background-color: white;
   padding-top: 0;
-  
+
 }
 
 .game-title.mini {
@@ -425,4 +427,4 @@ body {
     font-size: 24px;
     line-height: 100%;
     text-align: center;
-}/*# sourceMappingURL=style.css.map */
+}
